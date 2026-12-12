@@ -194,6 +194,16 @@
     "Plot": "The fourth and final installment in the Jumanji franchise, it is the direct sequel to Jumanji: The Next Level, the third film in the main series."
   },
   {
+    "imdbID": "tt13918446",
+    "Title": "Harry Potter",
+    "Year": "2026–",
+    "Type": "series",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjAxY2M0NzAtZDZmZS00OTMxLWExODEtZTBlYmZkZjNiNzQzXkEyXkFqcGc@._V1_QL75_UY562_CR91,0,380,562_.jpg",
+    "Genre": "Adventure, Drama, Fantasy",
+    "Released": "25 Dec 2026",
+    "Plot": "Plot unknown."
+  },
+  {
     "imdbID": "tt6779038",
     "Title": "Children of Blood and Bone",
     "Year": "2027",
@@ -242,6 +252,16 @@
     "Plot": "Third take on the Thomas Crown Affair movies."
   },
   {
+    "imdbID": "tt16744566",
+    "Title": "Sonic the Hedgehog 4",
+    "Year": "2027",
+    "Type": "movie",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMmIxMTdiNDctMDcyYi00N2RmLTk5Y2EtMWE5N2YzOTEyYjdlXkEyXkFqcGc@._V1_QL75_UY562_CR227,0,380,562_.jpg",
+    "Genre": "Animation, Action, Adventure",
+    "Runtime": "167 min",
+    "Released": "19 Mar 2027"
+  },
+  {
     "imdbID": "tt32561550",
     "Title": "Godzilla x Kong: Supernova",
     "Year": "2027",
@@ -270,6 +290,14 @@
     "Genre": "Comedy, Sci-Fi",
     "Released": "23 Apr 2027",
     "Plot": "Long-awaited sequel to Spaceballs (1987)."
+  },
+  {
+    "imdbID": "tt36416299",
+    "Title": "How to Train Your Dragon 2",
+    "Year": "2027",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Comedy",
+    "Released": "11 Jun 2027"
   },
   {
     "imdbID": "tt6113186",
@@ -376,5 +404,10 @@
     "Poster": "https://m.media-amazon.com/images/M/MV5BMWRlODExODctNzhjMC00NjNhLTliNzYtODc4Mjc4NzJjMzRmXkEyXkFqcGc@._V1_QL75_UX358_.jpg",
     "Genre": "Crime, Drama",
     "Plot": "Ex-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas."
+  },
+  {
+    "imdbID": "tt36958269",
+    "Title": "Fight for '84",
+    "Year": 2027
   }
 ]
