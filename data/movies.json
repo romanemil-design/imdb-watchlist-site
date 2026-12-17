@@ -243,6 +243,16 @@
     "Plot": "A damaged hacker named Case, thrust into digital espionage and high stakes crime with Molly, pulling a heist on corporate dynasty."
   },
   {
+    "imdbID": "tt33295857",
+    "Title": "Karoshi",
+    "Year": "2027",
+    "Type": "movie",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjBjOWQxMWUtNmUwNS00MmJkLThlZjEtMTc4MjA3ODBlYzU5XkEyXkFqcGc@._V1_CR98,29,749,1124_QL75_UX280_CR0,24,280,280_.jpg",
+    "Genre": "Action, Thriller",
+    "Released": "29 Jan 2027",
+    "Plot": "An ambitious exec faces pressure to fill a position after a tragic accident. But as she interviews the new candidate, she realizes something amiss."
+  },
+  {
     "imdbID": "tt36593129",
     "Title": "Untitled Glen Powell/Judd Apatow/Universal Project",
     "Year": "2027",
@@ -276,10 +286,11 @@
     "Title": "Sonic the Hedgehog 4",
     "Year": "2027",
     "Type": "movie",
-    "Poster": "https://m.media-amazon.com/images/M/MV5BMmIxMTdiNDctMDcyYi00N2RmLTk5Y2EtMWE5N2YzOTEyYjdlXkEyXkFqcGc@._V1_QL75_UY562_CR227,0,380,562_.jpg",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDhjMGU1ZmEtYTlkNC00MGU0LWI1OTktYWUxMDg1YjJiMzQxXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
     "Genre": "Animation, Action, Adventure",
     "Runtime": "167 min",
-    "Released": "19 Mar 2027"
+    "Released": "19 Mar 2027",
+    "Plot": "Sonic the Hedgehog, accompanied by a new heroine named Amy, faces a new technological rival known as Metal Sonic."
   },
   {
     "imdbID": "tt32561550",
@@ -310,6 +321,16 @@
     "Genre": "Comedy, Sci-Fi",
     "Released": "23 Apr 2027",
     "Plot": "Long-awaited sequel to Spaceballs (1987)."
+  },
+  {
+    "imdbID": "tt28069611",
+    "Title": "Star Wars: Starfighter",
+    "Year": "2027",
+    "Type": "movie",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZWFkM2JmMDktNWEyNS00NGRkLTk3NDMtMzA5YjQyMTM0NWI5XkEyXkFqcGc@._V1_SX300.jpg",
+    "Genre": "Action, Adventure, Fantasy",
+    "Released": "28 May 2027",
+    "Plot": "In a rebuilding galaxy, a solitary pilot becomes entangled in a crucial mission as new threats emerge. Their journey may alter the future of the Force itself."
   },
   {
     "imdbID": "tt36416299",
@@ -448,6 +469,21 @@
   {
     "imdbID": "tt36958269",
     "Title": "Fight for '84",
+    "Year": 2027
+  },
+  {
+    "imdbID": "tt34346117",
+    "Title": "Painter",
+    "Year": 2027
+  },
+  {
+    "imdbID": "tt0472429",
+    "Title": "Voltron",
+    "Year": 2027
+  },
+  {
+    "imdbID": "tt6823886",
+    "Title": "The Mark",
     "Year": 2027
   }
 ]
