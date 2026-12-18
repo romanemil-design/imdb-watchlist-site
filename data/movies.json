@@ -38,6 +38,17 @@
     "Plot": "Based on the sci-fi strip in the British comic 2000 AD, it follows the adventures of Rogue, a genetically engineered, blue-skinned super-soldier and his three comrades' search for the Traitor General."
   },
   {
+    "imdbID": "tt44270240",
+    "Title": "Hollow Trees",
+    "Year": "2026",
+    "Type": "movie",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNGE2NGNjNmYtNGQ2Yi00ZmE3LWJjMWEtYmIyZDI4ZTZiODA2XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "Genre": "Sci-Fi",
+    "Runtime": "80 min",
+    "Released": "12 Jul 2026",
+    "Plot": "Years after a devastating war, a hardened survivor and a young boy are forced from their home by a creature capable of imitating humans. As they journey north in search of refuge, their fragile bond is pushed to its limits."
+  },
+  {
     "imdbID": "tt31450459",
     "Title": "Digger",
     "Year": "2026",
@@ -126,10 +137,23 @@
     "Poster": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
     "Genre": "Action, Comedy",
     "Runtime": "110 min",
-    "imdbRating": "6.2",
-    "imdbVotes": "489",
+    "imdbRating": "6.4",
+    "imdbVotes": "5,225",
     "Released": "04 Dec 2026",
-    "Plot": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen overrunning the town's mall."
+    "Plot": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless crime lord and his henchmen overrunning the town's mall."
+  },
+  {
+    "imdbID": "tt34491649",
+    "Title": "Zero A.D.: The Birth of Christ",
+    "Year": "2026",
+    "Type": "movie",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZTgzOGI2MjgtZDg3NC00NDI4LWIwYTAtZjc1OTNhZjk0Y2Y2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Genre": "Drama, Thriller",
+    "Runtime": "115 min",
+    "imdbRating": "6.0",
+    "imdbVotes": "2,074",
+    "Released": "11 Dec 2026",
+    "Plot": "An empire in decay. A ruler consumed by fear. A star rising over Bethlehem. When Christ is born, Herod's terror erupts into the slaughter of the innocents, and Mary must protect the child promised to save the world. As violence spreads and hope flickers, the true battle begins"
   },
   {
     "imdbID": "tt21357150",
@@ -169,19 +193,11 @@
     "Type": "movie",
     "Poster": "https://m.media-amazon.com/images/M/MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
     "Genre": "Action, Comedy, Crime",
-    "Runtime": "140 min",
+    "Runtime": "143 min",
+    "imdbRating": "7.7",
+    "imdbVotes": "8,527",
     "Released": "23 Dec 2026",
-    "Plot": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer."
-  },
-  {
-    "imdbID": "tt34491649",
-    "Title": "Zero A.D.",
-    "Year": "2026",
-    "Type": "movie",
-    "Poster": "https://m.media-amazon.com/images/M/MV5BNjU2ZGE2MjktZjZhNC00ZWZiLWI2MTYtMThhZDJkZDQ3YTE2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
-    "Genre": "Drama, History, Thriller",
-    "Released": "25 Dec 2026",
-    "Plot": "A terrified king hunts a child of prophecy, and one woman must fight for the soul of mankind."
+    "Plot": "Los Angeles, 1977, eight years after the events of Once Upon a Time in Hollywood. Former stuntman Cliff Booth (Brad Pitt) now makes his living doing odd jobs and quietly fixing problems for Hollywood's elite. When talent agent Karen Crosby (Elizabeth Debicki) calls him about her client, TV star Charlie Peters (Scott Caan), the job pulls Cliff into a crime story involving the Verdusco brothers, a pair of gangsters causing chaos across the city."
   },
   {
     "imdbID": "tt35514120",
