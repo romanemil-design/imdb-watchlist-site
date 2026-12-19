@@ -160,9 +160,11 @@
     "Title": "Avengers: Doomsday",
     "Year": "2026",
     "Type": "movie",
-    "Poster": "https://m.media-amazon.com/images/M/MV5BMTdlMDgxNjAtNjkxOC00ZDYxLTg3MDEtZmIwZjIxOGMwYjVkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
     "Genre": "Action, Adventure, Sci-Fi",
-    "Runtime": "165 min",
+    "Runtime": "150 min",
+    "imdbRating": "6.9",
+    "imdbVotes": "108,829",
     "Released": "18 Dec 2026",
     "Plot": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know."
   },
@@ -171,8 +173,11 @@
     "Title": "Dune: Part Three",
     "Year": "2026",
     "Type": "movie",
-    "Poster": "https://m.media-amazon.com/images/M/MV5BYjk1NjgwZDMtYzI5OS00Y2Q4LWI1NmItNTE5OGU2NDVmMTAxXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
     "Genre": "Action, Adventure, Drama",
+    "Runtime": "150 min",
+    "imdbRating": "7.9",
+    "imdbVotes": "38,662",
     "Released": "18 Dec 2026",
     "Plot": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see."
   },
@@ -500,6 +505,11 @@
   {
     "imdbID": "tt6823886",
     "Title": "The Mark",
+    "Year": 2027
+  },
+  {
+    "imdbID": "tt32367444",
+    "Title": "Road House 2",
     "Year": 2027
   }
 ]
