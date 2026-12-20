@@ -100,16 +100,6 @@
     "Plot": "Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter island by their bureau chief, MJ (Steve Buscemi). Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students (Mariana di Girolamo and Ailín Salas) threatens to send everyone's trip to this remote paradise sideways."
   },
   {
-    "imdbID": "tt27988879",
-    "Title": "Ramayana",
-    "Year": "2026",
-    "Type": "movie",
-    "Poster": "https://m.media-amazon.com/images/M/MV5BMzljMTFkYTktMjQ0MC00NjFhLWFmOTEtOTMyZmVhNTBmYTMzXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
-    "Genre": "Action, Adventure, Drama",
-    "Released": "08 Nov 2026",
-    "Plot": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead."
-  },
-  {
     "imdbID": "tt34966140",
     "Title": "Focker-In-Law",
     "Year": "2026",
@@ -190,6 +180,19 @@
     "Genre": "Animation, Adventure, Comedy",
     "Released": "18 Dec 2026",
     "Plot": "The plot is being kept under wraps"
+  },
+  {
+    "imdbID": "tt18270542",
+    "Title": "Ray Gunn",
+    "Year": "2026",
+    "Type": "movie",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzBiOThmMTMtNTM4Zi00MDE2LWEyNmQtZTU0M2Q0NTM1NTU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Genre": "Animation, Action, Adventure",
+    "Runtime": "119 min",
+    "imdbRating": "7.5",
+    "imdbVotes": "3,300",
+    "Released": "18 Dec 2026",
+    "Plot": "The film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future world full of both humans and aliens."
   },
   {
     "imdbID": "tt36408401",
@@ -417,14 +420,6 @@
     "Poster": "https://m.media-amazon.com/images/M/MV5BNzUyNWFiNDEtNGFmNC00ZGQwLWJkNDItZTExYjE4YzJiYjQ5XkEyXkFqcGc@._V1_SX300.jpg",
     "Genre": "Drama, History, War",
     "Plot": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match."
-  },
-  {
-    "imdbID": "tt18270542",
-    "Title": "Ray Gunn",
-    "Year": "2026",
-    "Type": "movie",
-    "Genre": "Animation, Family, Sci-Fi",
-    "Plot": "The film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future wor..."
   },
   {
     "imdbID": "tt37171180",
